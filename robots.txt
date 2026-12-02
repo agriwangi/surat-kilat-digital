@@ -1,0 +1,4 @@
+# Surat Kilat Digital v2.2
+User-agent: *
+Allow: /
+Sitemap: https://GANTI-DOMAIN-ANDA.pages.dev/sitemap.xml
