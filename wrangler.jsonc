@@ -1,0 +1,9 @@
+{
+  // Surat Kilat Digital v2.2.1 — Cloudflare Workers (static assets). Pencipta: A Mustopa F — Tlp. 085956686001
+  "name": "surat-kilat-digital",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  }
+}
